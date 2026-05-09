@@ -1,0 +1,10 @@
+Flask
+torch
+Gunicorn
+fitz
+pandas
+transformers
+frontend
+PyMuPDf
+tools
+sentencepiece
